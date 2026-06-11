@@ -1,0 +1,10 @@
+fastapi==0.111.1
+uvicorn[standard]==0.23.2
+python-multipart>=0.0.7
+Pillow>=10.0.1
+numpy==1.26.4
+# loosen opencv pin to match available Windows wheels; consider opencv-python-headless for server
+opencv-python>=4.9.0.80
+realesrgan==0.3.0
+# torch installation may be large; install a CUDA or CPU build suited to your machine if needed
+torch==2.1.0
